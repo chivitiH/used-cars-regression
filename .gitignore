@@ -1,0 +1,26 @@
+# Data (trop gros)
+data/**/*.csv
+data/**/*.zip
+data/**/*.gz
+
+# Models
+models/*.pkl
+models/*.h5
+models/**/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.log
+
+# Keep structure
+!.gitkeep
